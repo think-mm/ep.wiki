@@ -1,6 +1,6 @@
 carousel animation before removing,
 
-```
+```html
   <div id="content-wrapper">
     <div class="site-section book_library">
       <div class="container">
